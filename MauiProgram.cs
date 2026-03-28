@@ -14,7 +14,11 @@ public static class MauiProgram
 				fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
 				fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
 			});
-
+#if WINDOWS
+		builder.Services.AddSingleton<IScreenshotService, ScreenshotService>();
+#else
+		builder.Services.AddSingleton<IScreenshotService, NoOpScreenshotService>();
+#endif
 #if DEBUG
 		builder.Logging.AddDebug();
 #endif

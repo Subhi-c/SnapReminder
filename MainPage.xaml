@@ -18,6 +18,12 @@
 
     <Button Text="Set Reminder"
             Clicked="OnSetReminderClicked" />
+            <Button Text="Capture Screenshot"
+        Clicked="OnCaptureScreenshotClicked" />
+
+<Image x:Name="previewImage"
+       HeightRequest="200"
+       Aspect="AspectFit" />
 
 </VerticalStackLayout>
 
