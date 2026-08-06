@@ -13,7 +13,7 @@ public partial class MainPage : ContentPage
 	{
 		InitializeComponent();
 		screenshotService = service;
-		timer = new Timer(30000); // check every 30 sec
+		timer = new Timer(30001); // check every 30 sec
 		timer.Elapsed += CheckReminders;
 		timer.Start();
 	}
